@@ -1,0 +1,6 @@
+{
+  "name": "Bharat AI Connect",
+  "description": "India's unified AI platform connecting government services, education, healthcare, agriculture, jobs, finance, smart cities, cybersecurity, and communities.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
